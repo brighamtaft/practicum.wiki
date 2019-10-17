@@ -1,6 +1,6 @@
 # Practicum Top 3 Ideas
-Group 17
-Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
+## Group 17
+## Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
 
 Piggy Bank - group decided on the child's piggy bank for the practicum project
 There will be different coin slots for quarters, dimes, nickels and pennies. Every time a coin is inserted into the appropriate slot a sensor (sensor) will recognize this and count what has been inserted. An LCD display screen will display the current amount inside the bank which can be cleared/reset with a button. The atmega328 (controller) will control the LCD (actuator). 
