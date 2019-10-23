@@ -18,11 +18,11 @@ Executive Summary / Concept of Operations
 
 The Child’s Bank is a device that counts coins and displays the amount of money accrued. The bank is intended as a learning and motivation device for children, to help them keep track of how much money they have saved. To use the piggy bank, you put coins into the slot(s), and the bank automatically keeps a record of what has been entered. 
 
-###Brief Market Analysis
+### Brief Market Analysis
 
 The intended audience are parents who are interested in teaching their children about money. The competition would be conventional piggy banks. Our product is different because it not only helps children save money but also teaches them and is interactive. This will sell for about 20 dollars because the processing requirements are low which will require a simple chip. The device will also have a simple mechanical design for the coin storage that will be easily mass produced and batteries are sold separately.
 
-###Requirements
+### Requirements
 
 MUST
 Count coins (pennies, nickels, dimes, and quarters)
@@ -52,14 +52,14 @@ Have a 3D printed animal-shaped enclosure
 
 
 
-###System Architecture
+### System Architecture
 
 High Level Block Diagram
 ![](https://lh5.googleusercontent.com/zldqLeDTyBGSobYxeMNGfzWZkUG0JEQBCAUCIiLL4NZ7bhBwTpCyJSA3qLzLyMpw6ireW6jPadqBuV36hpbQkMP1tClCFISg9AWesbWL864YGfmu9WFrVugUTo6D2xca6En-kc19)
 
 
 
-###Design Specification
+### Design Specification
 
 The sensor will be a switch with enough sensitivity to be set by the weight of a coin.
 The processor will be an ATMEGA328
