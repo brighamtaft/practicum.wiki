@@ -1,5 +1,5 @@
 ## Practicum Top 3 Ideas
-Group 17
+Group 17:
 Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
 
 Piggy Bank - group decided on the child's piggy bank for the practicum project
