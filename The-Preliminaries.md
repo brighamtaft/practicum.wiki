@@ -24,22 +24,22 @@ The intended audience are parents who are interested in teaching their children 
 ### Requirements
 
 MUST
-Count coins (pennies, nickels, dimes, and quarters)
-Store Coins
-Be easy to use
-Display the amount of money that has been added in a clear and obvious way
-Use atmega328 processor
-Be PCB-based with 25% surface mount components
+* Count coins (pennies, nickels, dimes, and quarters)
+* Store Coins
+* Be easy to use
+* Display the amount of money that has been added in a clear and obvious way
+* Use atmega328 processor
+* Be PCB-based with 25% surface mount components
 
 SHOULD
-Run on a battery
-Have an attractive enclosure
-Make the Mario coin sound when you insert a coin
+* Run on a battery
+* Have an attractive enclosure
+* Make the Mario coin sound when you insert a coin
 
 MAY
-Sort coins
-Be able to set a goal
-Have a 3D printed animal-shaped enclosure
+* Sort coins
+* Be able to set a goal
+* Have a 3D printed animal-shaped enclosure
 
 
 
@@ -60,9 +60,9 @@ High Level Block Diagram
 
 ### Design Specification
 
-The sensor will be a switch with enough sensitivity to be set by the weight of a coin.
-The processor will be an ATMEGA328
-The things that will be actuated are the inputs to the LCD screen
-The power supply will be about 5 Volts (Battery or USB)
-The mechanical design may be a wooden box with coin slots cut in and a lid to open it if we do not hit our must or may goals for a better box.
-We are going to use the Arduino development environment
+* The sensor will be a switch with enough sensitivity to be set by the weight of a coin.
+* The processor will be an ATMEGA328
+* The things that will be actuated are the inputs to the LCD screen
+* The power supply will be about 5 Volts (Battery or USB)
+* The mechanical design may be a wooden box with coin slots cut in and a lid to open it if we do not hit our must or may goals for a better box.
+* We are going to use the Arduino development environment
