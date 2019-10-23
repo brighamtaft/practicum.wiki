@@ -1,6 +1,5 @@
 ## Practicum Top 3 Ideas
-Group 17:
-Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
+### Group 17: Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
 
 Piggy Bank - group decided on the child's piggy bank for the practicum project
 There will be different coin slots for quarters, dimes, nickels and pennies. Every time a coin is inserted into the appropriate slot a sensor (sensor) will recognize this and count what has been inserted. An LCD display screen will display the current amount inside the bank which can be cleared/reset with a button. The atmega328 (controller) will control the LCD (actuator). 
@@ -14,7 +13,7 @@ For cars that are outdated/not equipped with the back up rear view cameras or wa
 Conclusion: We chose the piggy bank because it sounded interesting to implement and had various challenges that all of has had not dealt with before. The piggy bank practicum idea can be divided into several components that we can developed modularly. Additionally, the piggy bank is of realistic complexity for the timeline that we have.
 
 ## Product Design Specifications (PDS)
-Executive Summary / Concept of Operations
+### Executive Summary / Concept of Operations
 
 The Child’s Bank is a device that counts coins and displays the amount of money accrued. The bank is intended as a learning and motivation device for children, to help them keep track of how much money they have saved. To use the piggy bank, you put coins into the slot(s), and the bank automatically keeps a record of what has been entered. 
 
