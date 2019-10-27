@@ -71,7 +71,7 @@ High Level Block Diagram
 
 ## Preliminary Designs
 
-### Schematic 1st Draft
-
+### Schematic Rev1
+![](https://user-images.githubusercontent.com/56410922/67641098-95aa0b00-f8bc-11e9-92e3-aeb52b09ab04.JPG)
 
 ### Arduino Prototype
