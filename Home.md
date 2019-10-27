@@ -72,6 +72,6 @@ High Level Block Diagram
 ## Preliminary Designs
 
 ### Schematic 1st Draft
-![](C:\Users\brigh\Desktop\projects\ece411\Capture.JPG)
+
 
 ### Arduino Prototype
