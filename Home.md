@@ -1,3 +1,5 @@
+# The Preliminaries 
+
 ## Practicum Top 3 Ideas
 Group 17: Brigham Webster, Sarah Mehler, Jens Evans, Jose Alvarez
 
@@ -66,3 +68,7 @@ High Level Block Diagram
 * The power supply will be about 5 Volts (Battery or USB)
 * The mechanical design may be a wooden box with coin slots cut in and a lid to open it if we do not hit our must or may goals for a better box.
 * We are going to use the Arduino development environment
+
+## Preliminary Schematic
+
+## Arduino Prototype
