@@ -75,3 +75,4 @@ High Level Block Diagram
 ![](https://user-images.githubusercontent.com/56410922/67641098-95aa0b00-f8bc-11e9-92e3-aeb52b09ab04.JPG)
 
 ### Arduino Prototype
+![](https://user-images.githubusercontent.com/56410922/67910905-c058c580-fb41-11e9-8500-7d55b0c789d1.jpg)
