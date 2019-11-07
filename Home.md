@@ -78,3 +78,6 @@ High Level Block Diagram
 ![](https://user-images.githubusercontent.com/56410922/67911239-2134cd80-fb43-11e9-9fe4-fae47228bbf8.jpg)
 
 Several of the parts that we need haven't arrived yet. The first prototype was done with an arduino just to verify that the code is working. Instead of sensors buttons were used to simulate the quarter/dime/nickel/penny. As soon as the voltage regulator and sensors arrive will need to update prototype and implement on atmega328PU without the arduino PCB.
+
+## Schedule
+![](https://user-images.githubusercontent.com/56410998/68412613-66f42600-0141-11ea-8021-2d9aa4191e56.png)
