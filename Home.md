@@ -87,3 +87,6 @@ Several of the parts that we need haven't arrived yet. The first prototype was d
 
 ## PCB Layout Rough Draft
 ![](https://user-images.githubusercontent.com/56410922/68831709-f9298c00-0663-11ea-89eb-1fa4792a1a39.png)
+
+## Next Level Design
+![](https://user-images.githubusercontent.com/56410922/68879600-8a2d5100-06be-11ea-8b35-b41e1d7f29c3.JPG)
