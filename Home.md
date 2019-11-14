@@ -81,3 +81,9 @@ Several of the parts that we need haven't arrived yet. The first prototype was d
 
 ## Schedule
 ![](https://user-images.githubusercontent.com/56410998/68412613-66f42600-0141-11ea-8021-2d9aa4191e56.png)
+
+## BOM
+![](https://user-images.githubusercontent.com/56410922/68831859-53c2e800-0664-11ea-8105-b0e81e0ab599.JPG)
+
+## PCB Layout Rough Draft
+![](https://user-images.githubusercontent.com/56410922/68831709-f9298c00-0663-11ea-89eb-1fa4792a1a39.png)
