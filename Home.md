@@ -91,6 +91,9 @@ The sensor wiring prototype used in the breadboard and PCB circuit integrations.
 ## BOM
 ![](https://user-images.githubusercontent.com/56410922/68831859-53c2e800-0664-11ea-8105-b0e81e0ab599.JPG)
 
+## Electrical and Mechanical Integration
+![](https://user-images.githubusercontent.com/56410922/70367684-26c6b700-1857-11ea-9d06-6a0176f5cee0.png)
+
 ## First Fully Functional Prototype
 ![](https://user-images.githubusercontent.com/56410922/70367521-8328d700-1855-11ea-89b8-01b96d2bad83.JPG)
 
