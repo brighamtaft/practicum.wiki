@@ -83,14 +83,14 @@ The breadboard circuit used to test the atmega328p LCD and sensor integration.
 The sensor wiring prototype used in the breadboard and PCB circuit integrations.
 
 ## Final Schematic
+![](https://user-images.githubusercontent.com/56410922/70367508-68eef900-1855-11ea-9331-2762c91544a3.JPG)
 
-
-##Final Board Layout
-
+## Final Board Layout
+![](https://user-images.githubusercontent.com/56410922/70367512-6d1b1680-1855-11ea-94a2-b3ec7599ab2b.JPG)
 
 ## BOM
 ![](https://user-images.githubusercontent.com/56410922/68831859-53c2e800-0664-11ea-8105-b0e81e0ab599.JPG)
 
 ## First Fully Functional Prototype
-
+![](https://user-images.githubusercontent.com/56410922/70367521-8328d700-1855-11ea-89b8-01b96d2bad83.JPG)
 
