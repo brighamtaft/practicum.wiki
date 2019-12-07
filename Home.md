@@ -32,7 +32,6 @@ MUST
 * Display the amount of money that has been added in a clear and obvious way
 * Use atmega328 processor
 * Be PCB-based with 25% surface mount components
-
 SHOULD
 * Run on a battery
 * Have an attractive enclosure
@@ -43,24 +42,17 @@ MAY
 * Be able to set a goal
 * Have a 3D printed animal-shaped enclosure
 
+## Schedule
+![](https://user-images.githubusercontent.com/56410998/68412613-66f42600-0141-11ea-8021-2d9aa4191e56.png)
 
+# Design
 
-
-
-
-
-
-
-
-
-### System Architecture
+## System Architecture
 
 High Level Block Diagram
 ![](https://lh5.googleusercontent.com/zldqLeDTyBGSobYxeMNGfzWZkUG0JEQBCAUCIiLL4NZ7bhBwTpCyJSA3qLzLyMpw6ireW6jPadqBuV36hpbQkMP1tClCFISg9AWesbWL864YGfmu9WFrVugUTo6D2xca6En-kc19)
 
-
-
-### Design Specification
+## Design Specification
 
 * The sensor will be a switch with enough sensitivity to be set by the weight of a coin.
 * The processor will be an ATMEGA328
@@ -69,24 +61,36 @@ High Level Block Diagram
 * The mechanical design may be a wooden box with coin slots cut in and a lid to open it if we do not hit our must or may goals for a better box.
 * We are going to use the Arduino development environment
 
-## Preliminary Designs
+## Next Level Design
+![](https://user-images.githubusercontent.com/56410922/68879600-8a2d5100-06be-11ea-8b35-b41e1d7f29c3.JPG)
 
-### Schematic Rev1
+## Schematic Rev1
 ![](https://user-images.githubusercontent.com/56410922/67641098-95aa0b00-f8bc-11e9-92e3-aeb52b09ab04.JPG)
-
-### Arduino Prototype
-![](https://user-images.githubusercontent.com/56410922/67911239-2134cd80-fb43-11e9-9fe4-fae47228bbf8.jpg)
-
-Several of the parts that we need haven't arrived yet. The first prototype was done with an arduino just to verify that the code is working. Instead of sensors buttons were used to simulate the quarter/dime/nickel/penny. As soon as the voltage regulator and sensors arrive will need to update prototype and implement on atmega328PU without the arduino PCB.
-
-## Schedule
-![](https://user-images.githubusercontent.com/56410998/68412613-66f42600-0141-11ea-8021-2d9aa4191e56.png)
-
-## BOM
-![](https://user-images.githubusercontent.com/56410922/68831859-53c2e800-0664-11ea-8105-b0e81e0ab599.JPG)
 
 ## PCB Layout Rough Draft
 ![](https://user-images.githubusercontent.com/56410922/68831709-f9298c00-0663-11ea-89eb-1fa4792a1a39.png)
 
-## Next Level Design
-![](https://user-images.githubusercontent.com/56410922/68879600-8a2d5100-06be-11ea-8b35-b41e1d7f29c3.JPG)
+## Arduino Prototype
+![](https://user-images.githubusercontent.com/56410922/67911239-2134cd80-fb43-11e9-9fe4-fae47228bbf8.jpg)
+
+Several of the parts that we need haven't arrived yet. The first prototype was done with an arduino just to verify that the code is working. Instead of sensors buttons were used to simulate the quarter/dime/nickel/penny. As soon as the voltage regulator and sensors arrive will need to update prototype and implement on atmega328PU without the arduino PCB.
+
+## Breadboard Prototype
+![](https://user-images.githubusercontent.com/56410922/70367164-57f0b880-1852-11ea-8dd8-b8cdb251d92d.jpg)
+The breadboard circuit used to test the atmega328p LCD and sensor integration. 
+
+![](https://user-images.githubusercontent.com/56410922/70367144-2677ed00-1852-11ea-8749-42176aefd350.jpg)
+The sensor wiring prototype used in the breadboard and PCB circuit integrations.
+
+## Final Schematic
+
+
+##Final Board Layout
+
+
+## BOM
+![](https://user-images.githubusercontent.com/56410922/68831859-53c2e800-0664-11ea-8105-b0e81e0ab599.JPG)
+
+## First Fully Functional Prototype
+
+
